@@ -1,0 +1,8 @@
+{
+  "appId": "com.omniai.superapp",
+  "appName": "OmniAI",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true
+  }
+}
