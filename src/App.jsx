@@ -2,7 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import { Send, Mic, MicOff, Sparkles, ShieldCheck, Copy, Check, RotateCcw } from "lucide-react";
 
 const MODELS = [
-  { id: "gemini-2.5-flash", label: "Gemini 2.5 Flash", tag: "Free Ready" },
+  { id: "gemini-3.5-flash-lite", label: "Gemini 3.5 Flash-Lite", tag: "Free Ready" },
   { id: "openai/gpt-4o-mini", label: "ChatGPT (GPT-4o)", tag: "OpenRouter" },
   { id: "anthropic/claude-sonnet-4", label: "Claude Sonnet", tag: "OpenRouter" },
   { id: "x-ai/grok-3-mini", label: "Grok", tag: "OpenRouter" },
