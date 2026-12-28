@@ -13,7 +13,7 @@ export default async function handler(req, res) {
 
   try {
     const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body || {};
-    const { model = "gemini-2.5-flash", messages = [], deepVerify = true } = body;
+    const { model = "gemini-3.5-flash-lite",    messages = [], deepVerify = true } = body;
 
     const geminiKey = process.env.GEMINI_API_KEY;
     const openRouterKey = process.env.OPENROUTER_API_KEY;
@@ -50,7 +50,7 @@ export default async function handler(req, res) {
 
     // 2. OpenRouter API (ChatGPT, Claude, Grok, Perplexity, Gemini)
     if (openRouterKey) {
-      const orModel = model === "gemini-2.5-flash" ? "google/gemini-2.5-flash" : model;
+      const orModel = model === "gemini-3.5-flash-lite" ? "google/gemini-3.5-flash-lite" : model;
       const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
         method: "POST",
         headers: {
